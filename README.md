@@ -27,9 +27,26 @@ This project analyzes Zicasso travel customer data to uncover patterns in custom
 ## 2. Exploratory Data Analysis (EDA)
 
 **Key visualizations:**
-- **Distribution plots** for total budget, trip duration, price per night, booking lead time, price per person, and description length, comparing repeat and non-repeat travelers.
-- **Bar charts** for categorical variables such as budget flexibility and presence of children on the trip.
-- **Seasonality line plots** showing the distribution of trip departure months for both groups.
+
+<p align="center">
+  <img src="imgs/booking_leadtime.png" alt="Booking Lead Time Distribution" width="500"/>
+</p>
+<p align="center"><em>Booking lead time for repeat vs. non-repeat travelers.</em></p>
+
+<p align="center">
+  <img src="imgs/budget_flexibility.png" alt="Budget Flexibility Distribution" width="500"/>
+</p>
+<p align="center"><em>Budget flexibility comparison between groups.</em></p>
+
+<p align="center">
+  <img src="imgs/price_per_person.png" alt="Price per Person Distribution" width="500"/>
+</p>
+<p align="center"><em>Price per person for both groups.</em></p>
+
+<p align="center">
+  <img src="imgs/seasonality.png" alt="Seasonality by Departure Month" width="500"/>
+</p>
+<p align="center"><em>Trip seasonality by group (departure month).</em></p>
 
 **Findings:**
 - Most travelers are one-time buyers (about 88%).
