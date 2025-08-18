@@ -2,6 +2,8 @@
 
 <img src="imgs/zicasso.png" alt="Zicasso Logo" width="450"/>
 
+handcrafted travel out of a zillion possibilities.
+
 ## Overview
 
 This project analyzes Zicasso travel customer data to uncover patterns in customer behavior, identify factors influencing repeat purchases, and provide actionable business insights. The analysis covers data cleaning, exploratory data analysis (EDA), statistical evaluation, and key recommendations for customer retention and marketing.
@@ -29,22 +31,22 @@ This project analyzes Zicasso travel customer data to uncover patterns in custom
 **Key visualizations:**
 
 <p align="center">
-  <img src="imgs/booking_leadtime.png" alt="Booking Lead Time Distribution" width="500"/>
+  <img src="imgs/booking_leadtime.png" alt="Booking Lead Time Distribution" width="1000"/>
 </p>
 <p align="center"><em>Booking lead time for repeat vs. non-repeat travelers.</em></p>
 
 <p align="center">
-  <img src="imgs/budget_flexibility.png" alt="Budget Flexibility Distribution" width="500"/>
+  <img src="imgs/budget_flexibility.png" alt="Budget Flexibility Distribution" width="1000"/>
 </p>
 <p align="center"><em>Budget flexibility comparison between groups.</em></p>
 
 <p align="center">
-  <img src="imgs/price_per_person.png" alt="Price per Person Distribution" width="500"/>
+  <img src="imgs/price_per_person.png" alt="Price per Person Distribution" width="1000"/>
 </p>
 <p align="center"><em>Price per person for both groups.</em></p>
 
 <p align="center">
-  <img src="imgs/seasonality.png" alt="Seasonality by Departure Month" width="500"/>
+  <img src="imgs/seasonality.png" alt="Seasonality by Departure Month" width="1000"/>
 </p>
 <p align="center"><em>Trip seasonality by group (departure month).</em></p>
 
@@ -60,6 +62,11 @@ This project analyzes Zicasso travel customer data to uncover patterns in custom
 **Tests performed:**
 - **t-tests** for numerical variables (e.g., total budget, trip duration, price per night, booking lead time, price per person, description length).
 - **Chi-squared tests** for categorical variables (e.g., trip_has_children, budget_flexibility, departure_month).
+
+<p align="center">
+  <img src="imgs/statistical_tests.png" alt="Statistical Tests over DataSet Metrics" width="500"/>
+</p>
+<p align="center"><em>Statistical Tests over important DataSet Metrics.</em></p>
 
 **Significant results:**
 - **Booking Lead Time:** Non-repeat travelers book further in advance (mean: 181 days) than repeat travelers (mean: 168 days), p < 0.05.
