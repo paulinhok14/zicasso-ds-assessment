@@ -1,12 +1,10 @@
-# Zicasso Travel Customer Analysis
-
-<img src="imgs/zicasso.png" alt="Zicasso Logo" width="450"/>
+<img src="imgs/zicasso.png" alt="Zicasso Logo" width="400" height="100"/>
 
 handcrafted travel out of a zillion possibilities.
 
 ## Overview
 
-This project analyzes Zicasso travel customer data to uncover patterns in customer behavior, identify factors influencing repeat purchases, and provide actionable business insights. The analysis covers data cleaning, exploratory data analysis (EDA), statistical evaluation, and key recommendations for customer retention and marketing.
+This project analyzes Zicasso travel customer data to uncover patterns in customer behavior, identify factors influencing repeat purchases, and provide actionable business insights.
 
 ---
 
@@ -74,9 +72,6 @@ This project analyzes Zicasso travel customer data to uncover patterns in custom
 - **Budget Flexibility:** Travelers with a restricted budget are less likely to become repeat customers.
 - **Seasonality:** The timing of trips throughout the year differs significantly between groups.
 
-**Non-significant results:**  
-- No significant differences in total budget, trip duration, price per night, description length, or presence of children.
-
 ---
 
 ## 4. Key Insights
@@ -94,20 +89,3 @@ This project analyzes Zicasso travel customer data to uncover patterns in custom
 - **Develop a customer segmentation model** using additional features (e.g., traveler origin, demographics) to enable more personalized marketing and retention strategies.
 - **Monitor booking lead times** and consider targeted follow-ups for customers who book far in advance.
 - **Continue to analyze seasonality** and other behavioral patterns as more data becomes available.
-
----
-
-## 6. Visual Examples
-
-_See the notebook for all charts and code. Example visualizations include:_
-- Histograms comparing total budget and booking lead time
-- Bar charts for budget flexibility
-- Line plots for seasonality by departure month
-
----
-
-## 7. Files
-
-- `notebooks/1_full_travel_customer_analysis.ipynb`: Full analysis, code, and visualizations.
-- `data/`: Raw and processed datasets.
-
